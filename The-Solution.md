@@ -1,0 +1,1 @@
+The typing game is a side scroller, Role Playing Game (RPG) that progresses as the user copies over the provided code snippet.Their success is contingent on their input speed and accuracy.
