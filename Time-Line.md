@@ -1,10 +1,10 @@
-Week 1-2: flesh out MVP
+Week 1: flesh out MVP
 - backend 
    API implementation Cors issues?
    bug fixes code review
 
-- frontend
-  Do design colors structure CSS? scss sass? accessibility?
+Week 2: frontend
+- Do design colors structure CSS? scss sass? accessibility?
 
 - connecting both
 
