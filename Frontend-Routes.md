@@ -1,9 +1,9 @@
-| FE Route | Backend Route |
-| ----------- | ----------- | ----------- | -----------        |  
-| /signup     | /signup     | POST        | /users             |
-| /login      | /login      | GET         | /users/:id         |
-| /dashboard  | /dashboard  | INDEX       | /user/info         |  
-| /dashboard  | /dashboard  | INDEX       | /user/info         |
-| /dashboard  | /dashboard  | INDEX       | /user/info         |
-| /dashboard  | /dashboard  | INDEX       | /user/info         | 
+| FE Route    | Backend Route |
+| ----------- | ------------- |
+| /signup     | /signup       |
+| /login      | /login        | 
+| /dashboard  | /dashboard    | 
+| /dashboard  | /dashboard    | 
+| /dashboard  | /dashboard    | 
+| /dashboard  | /dashboard    | 
  
