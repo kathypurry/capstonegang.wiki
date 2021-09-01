@@ -1,4 +1,4 @@
-|FE Route| Backend Route|
+| FE Route | Backend Route |
 | ----------- | ----------- | ----------- | -----------        |  
 | /signup     | /signup     | POST        | /users             |
 | /login      | /login      | GET         | /users/:id         |
